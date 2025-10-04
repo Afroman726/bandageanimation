@@ -1,0 +1,14 @@
+{
+  "type": "Code",
+  "modid": "bandageanimation",
+  "name": "bandageanimation",
+  "authors": [
+    "Afroman726"
+  ],
+  "description": "Adds wrapping animation to healing items with MP sync, sounds, and refined particles",
+  "version": "0.2.7",
+  "dependencies": {
+    "game": ""
+  },
+  "side": "universal"
+}

@@ -1,0 +1,904 @@
+[
+  {
+    "file": "game:entities/humanoid/player",
+    "op": "Add",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "bandageintro",
+      "animation": "bandageintro",
+      "blendMode": "Add",
+      "animationSpeed": 1.0,
+      "suppressDefaultAnimation": true,
+      "weight": 20.0
+    },
+    "elementWeight": {
+      "LowerArmL": 20,
+      "UpperArmL": 20,
+      "UpperArmR": 20,
+      "LowerArmR": 20
+    },
+    "elementBlendMode": {
+      "LowerArmL": "Average",
+      "UpperArmL": "Average",
+      "UpperArmR": "Average",
+      "LowerArmR": "Average"
+    }
+  },
+  {
+    "file": "game:entities/humanoid/player",
+    "op": "Add",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "bandageloop",
+      "animation": "bandageloop",
+      "blendMode": "Add",
+      "animationSpeed": 0.8,
+      "suppressDefaultAnimation": true,
+      "weight": 20.0
+    },
+    "elementWeight": {
+      "LowerArmL": 20,
+      "UpperArmL": 20,
+      "UpperArmR": 20,
+      "LowerArmR": 20
+    },
+    "elementBlendMode": {
+      "LowerArmL": "Average",
+      "UpperArmL": "Average",
+      "UpperArmR": "Average",
+      "LowerArmR": "Average"
+    }
+  },
+  {
+    "file": "game:entities/humanoid/player",
+    "op": "Add",
+    "path": "/client/animations/-",
+    "value": {
+      "code": "bandageloop-alternative",
+      "animation": "bandageloop-alternative",
+      "blendMode": "Add",
+      "animationSpeed": 0.8,
+      "suppressDefaultAnimation": true,
+      "weight": 20.0
+    },
+    "elementWeight": {
+      "LowerArmL": 20,
+      "UpperArmL": 20,
+      "UpperArmR": 20,
+      "LowerArmR": 20
+    },
+    "elementBlendMode": {
+      "LowerArmL": "Average",
+      "UpperArmL": "Average",
+      "UpperArmR": "Average",
+      "LowerArmR": "Average"
+    }
+  },
+  {
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "op": "Add",
+    "path": "/animations/-",
+    "value": {
+      "name": "bandageintro",
+      "code": "bandageintro",
+      "quantityframes": 21,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Stop",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "LowerArmL": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            },
+            "UpperArmL": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            },
+            "UpperArmR": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            },
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            },
+            "Head": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            },
+            "UpperTorso": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            },
+            "Neck": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            },
+            "LowerTorso": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            }
+          }
+        },
+        {
+          "frame": 5,
+          "elements": {
+            "LowerArmL": {
+              "rotationX": 7.0,
+              "rotationY": -15.0,
+              "rotationZ": -35.0
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 0.0,
+              "rotationZ": -14.0
+            },
+            "UpperArmR": {
+              "rotationX": 8.5,
+              "rotationY": 0.0,
+              "rotationZ": -3.5
+            },
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": -23.5
+            },
+            "Head": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 4.0
+            },
+            "UpperTorso": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 1.0
+            },
+            "Neck": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.5
+            },
+            "LowerTorso": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            }
+          }
+        },
+        {
+          "frame": 10,
+          "elements": {
+            "LowerArmL": {
+              "rotationX": 14.0,
+              "rotationY": -30.0,
+              "rotationZ": -70.0
+            },
+            "UpperArmL": {
+              "rotationX": -28.0,
+              "rotationY": 0.0,
+              "rotationZ": -28.0
+            },
+            "UpperArmR": {
+              "rotationX": 17.0,
+              "rotationY": 0.0,
+              "rotationZ": -7.0
+            },
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": -47.0
+            },
+            "Head": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 8.0
+            },
+            "UpperTorso": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 2.0
+            },
+            "Neck": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 1.0
+            },
+            "LowerTorso": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            }
+          }
+        },
+        {
+          "frame": 15,
+          "elements": {
+            "UpperArmR": {
+              "rotationX": 28.0,
+              "rotationY": 0.0,
+              "rotationZ": -28.0
+            },
+            "UpperArmL": {
+              "rotationX": -25.0,
+              "rotationY": 0.0,
+              "rotationZ": -28.0
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -17.0,
+              "rotationZ": -70.0
+            },
+            "UpperTorso": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 3.0
+            },
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 19.0,
+              "rotationZ": -61.0
+            },
+            "Neck": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 1.5
+            },
+            "Head": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 8.5
+            },
+            "LowerTorso": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            }
+          }
+        },
+        {
+          "frame": 20,
+          "elements": {
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -11.0,
+              "rotationZ": -64.0
+            },
+            "UpperArmL": {
+              "rotationX": -28.0,
+              "rotationY": 6.0,
+              "rotationZ": -28.0
+            },
+            "UpperTorso": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 5.0
+            },
+            "UpperArmR": {
+              "rotationX": 28.0,
+              "rotationY": 0.0,
+              "rotationZ": -28.0
+            },
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 19.0,
+              "rotationZ": -61.0
+            },
+            "Neck": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 1.5
+            },
+            "Head": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 8.5
+            },
+            "LowerTorso": {
+              "rotationX": 0.0,
+              "rotationY": 0.0,
+              "rotationZ": 0.0
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "op": "Add",
+    "path": "/animations/-",
+    "value": {
+      "name": "bandageloop",
+      "code": "bandageloop",
+      "quantityframes": 26,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -18.0,
+              "rotationZ": -62.5
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -36.0
+            },
+            "Head": {
+              "rotationX": 5.0,
+              "rotationY": 0.0,
+              "rotationZ": 9.0
+            },
+            "Neck": {
+              "rotationX": 2.0,
+              "rotationY": 0.0,
+              "rotationZ": 3.0
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            },
+            "LowerArmR": {
+              "rotationX": 6.0,
+              "rotationY": 28.0,
+              "rotationZ": -94.0
+            },
+            "UpperTorso": {
+              "rotationX": 1.0,
+              "rotationY": 0.0,
+              "rotationZ": 6.0
+            }
+          }
+        },
+        {
+          "frame": 7,
+          "elements": {
+            "LowerArmR": {
+              "rotationX": 3.0,
+              "rotationY": 33.5,
+              "rotationZ": -94.0
+            },
+            "Neck": {
+              "rotationX": 2.25,
+              "rotationY": 0.0,
+              "rotationZ": 3.1
+            },
+            "Head": {
+              "rotationX": 5.5,
+              "rotationY": 0.0,
+              "rotationZ": 9.25
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -37.5
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -18.0,
+              "rotationZ": -62.5
+            },
+            "UpperTorso": {
+              "rotationX": 1.25,
+              "rotationY": 0.0,
+              "rotationZ": 6.25
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            }
+          }
+        },
+        {
+          "frame": 10,
+          "elements": {
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 39.0,
+              "rotationZ": -94.0
+            },
+            "Neck": {
+              "rotationX": 2.5,
+              "rotationY": 0.0,
+              "rotationZ": 3.2
+            },
+            "Head": {
+              "rotationX": 6.0,
+              "rotationY": 0.0,
+              "rotationZ": 9.5
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -39.0
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -19.0,
+              "rotationZ": -61.0
+            },
+            "UpperTorso": {
+              "rotationX": 1.5,
+              "rotationY": 0.0,
+              "rotationZ": 6.5
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            }
+          }
+        },
+        {
+          "frame": 15,
+          "elements": {
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 33.0,
+              "rotationZ": -94.0
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -39.0
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -19.0,
+              "rotationZ": -61.0
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            },
+            "UpperTorso": {
+              "rotationX": 1.5,
+              "rotationY": 0.0,
+              "rotationZ": 7.0
+            },
+            "Head": {
+              "rotationX": 6.0,
+              "rotationY": 0.0,
+              "rotationZ": 10.0
+            },
+            "Neck": {
+              "rotationX": 2.5,
+              "rotationY": 0.0,
+              "rotationZ": 4.0
+            }
+          }
+        },
+        {
+          "frame": 17,
+          "elements": {
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 22.0,
+              "rotationZ": -94.0
+            },
+            "UpperTorso": {
+              "rotationX": 1.75,
+              "rotationY": 0.0,
+              "rotationZ": 7.5
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -39.0
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -20.5,
+              "rotationZ": -61.0
+            },
+            "Neck": {
+              "rotationX": 2.75,
+              "rotationY": 0.0,
+              "rotationZ": 4.25
+            },
+            "Head": {
+              "rotationX": 6.5,
+              "rotationY": 0.0,
+              "rotationZ": 10.0
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            }
+          }
+        },
+        {
+          "frame": 20,
+          "elements": {
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 11.0,
+              "rotationZ": -94.0
+            },
+            "UpperTorso": {
+              "rotationX": 2.0,
+              "rotationY": 0.0,
+              "rotationZ": 8.0
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -39.0
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -22.0,
+              "rotationZ": -61.0
+            },
+            "Neck": {
+              "rotationX": 3.0,
+              "rotationY": 0.0,
+              "rotationZ": 4.5
+            },
+            "Head": {
+              "rotationX": 7.0,
+              "rotationY": 0.0,
+              "rotationZ": 10.0
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            }
+          }
+        },
+        {
+          "frame": 25,
+          "elements": {
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -28.0
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -36.0
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -17.0,
+              "rotationZ": -64.0
+            },
+            "LowerArmR": {
+              "rotationX": 8.0,
+              "rotationY": 8.0,
+              "rotationZ": -94.0
+            },
+            "Head": {
+              "rotationX": 5.0,
+              "rotationY": 0.0,
+              "rotationZ": 9.0
+            },
+            "Neck": {
+              "rotationX": 2.0,
+              "rotationY": 0.0,
+              "rotationZ": 3.0
+            },
+            "UpperTorso": {
+              "rotationX": 1.0,
+              "rotationY": 0.0,
+              "rotationZ": 6.5
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "file": "game:shapes/entity/humanoid/seraph-faceless.json",
+    "op": "Add",
+    "path": "/animations/-",
+    "value": {
+      "name": "bandageloop-alternative",
+      "code": "bandageloop-alternative",
+      "quantityframes": 26,
+      "onActivityStopped": "EaseOut",
+      "onAnimationEnd": "Repeat",
+      "keyframes": [
+        {
+          "frame": 0,
+          "elements": {
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -18.0,
+              "rotationZ": -62.5
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -36.0
+            },
+            "Head": {
+              "rotationX": 5.0,
+              "rotationY": 0.0,
+              "rotationZ": 9.0
+            },
+            "Neck": {
+              "rotationX": 2.0,
+              "rotationY": 0.0,
+              "rotationZ": 3.0
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            },
+            "LowerArmR": {
+              "rotationX": 6.0,
+              "rotationY": 28.0,
+              "rotationZ": -94.0
+            },
+            "UpperTorso": {
+              "rotationX": 1.0,
+              "rotationY": 0.0,
+              "rotationZ": 6.0
+            }
+          }
+        },
+        {
+          "frame": 7,
+          "elements": {
+            "LowerArmR": {
+              "rotationX": 3.0,
+              "rotationY": 33.5,
+              "rotationZ": -94.0
+            },
+            "Neck": {
+              "rotationX": 2.25,
+              "rotationY": 0.0,
+              "rotationZ": 3.1
+            },
+            "Head": {
+              "rotationX": 5.5,
+              "rotationY": 0.0,
+              "rotationZ": 9.25
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -37.5
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -18.0,
+              "rotationZ": -62.5
+            },
+            "UpperTorso": {
+              "rotationX": 1.25,
+              "rotationY": 0.0,
+              "rotationZ": 6.25
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            }
+          }
+        },
+        {
+          "frame": 10,
+          "elements": {
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 39.0,
+              "rotationZ": -94.0
+            },
+            "Neck": {
+              "rotationX": 2.5,
+              "rotationY": 0.0,
+              "rotationZ": 3.2
+            },
+            "Head": {
+              "rotationX": 6.0,
+              "rotationY": 0.0,
+              "rotationZ": 9.5
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -39.0
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -19.0,
+              "rotationZ": -61.0
+            },
+            "UpperTorso": {
+              "rotationX": 1.5,
+              "rotationY": 0.0,
+              "rotationZ": 6.5
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            }
+          }
+        },
+        {
+          "frame": 15,
+          "elements": {
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 33.0,
+              "rotationZ": -94.0
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -39.0
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -19.0,
+              "rotationZ": -61.0
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            },
+            "UpperTorso": {
+              "rotationX": 1.5,
+              "rotationY": 0.0,
+              "rotationZ": 7.0
+            },
+            "Head": {
+              "rotationX": 6.0,
+              "rotationY": 0.0,
+              "rotationZ": 10.0
+            },
+            "Neck": {
+              "rotationX": 2.5,
+              "rotationY": 0.0,
+              "rotationZ": 4.0
+            }
+          }
+        },
+        {
+          "frame": 17,
+          "elements": {
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 22.0,
+              "rotationZ": -94.0
+            },
+            "UpperTorso": {
+              "rotationX": 1.75,
+              "rotationY": 0.0,
+              "rotationZ": 7.5
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -39.0
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -20.5,
+              "rotationZ": -61.0
+            },
+            "Neck": {
+              "rotationX": 2.75,
+              "rotationY": 0.0,
+              "rotationZ": 4.25
+            },
+            "Head": {
+              "rotationX": 6.5,
+              "rotationY": 0.0,
+              "rotationZ": 10.0
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            }
+          }
+        },
+        {
+          "frame": 20,
+          "elements": {
+            "LowerArmR": {
+              "rotationX": 0.0,
+              "rotationY": 11.0,
+              "rotationZ": -94.0
+            },
+            "UpperTorso": {
+              "rotationX": 2.0,
+              "rotationY": 0.0,
+              "rotationZ": 8.0
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -39.0
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -22.0,
+              "rotationZ": -61.0
+            },
+            "Neck": {
+              "rotationX": 3.0,
+              "rotationY": 0.0,
+              "rotationZ": 4.5
+            },
+            "Head": {
+              "rotationX": 7.0,
+              "rotationY": 0.0,
+              "rotationZ": 10.0
+            },
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -25.0
+            }
+          }
+        },
+        {
+          "frame": 25,
+          "elements": {
+            "UpperArmR": {
+              "rotationX": 21.0,
+              "rotationY": 25.0,
+              "rotationZ": -28.0
+            },
+            "UpperArmL": {
+              "rotationX": -14.0,
+              "rotationY": 3.0,
+              "rotationZ": -36.0
+            },
+            "LowerArmL": {
+              "rotationX": 30.0,
+              "rotationY": -17.0,
+              "rotationZ": -64.0
+            },
+            "LowerArmR": {
+              "rotationX": 8.0,
+              "rotationY": 8.0,
+              "rotationZ": -94.0
+            },
+            "Head": {
+              "rotationX": 5.0,
+              "rotationY": 0.0,
+              "rotationZ": 9.0
+            },
+            "Neck": {
+              "rotationX": 2.0,
+              "rotationY": 0.0,
+              "rotationZ": 3.0
+            },
+            "UpperTorso": {
+              "rotationX": 1.0,
+              "rotationY": 0.0,
+              "rotationZ": 6.5
+            }
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "bandageanimation", "bandageanimation\bandageanimation.csproj", "{17756540-5947-4DFE-8094-C66E1E6D7B74}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CakeBuild", "CakeBuild\CakeBuild.csproj", "{E23F1E64-37FC-4463-8158-E4D8BE9923D0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{17756540-5947-4DFE-8094-C66E1E6D7B74}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17756540-5947-4DFE-8094-C66E1E6D7B74}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17756540-5947-4DFE-8094-C66E1E6D7B74}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17756540-5947-4DFE-8094-C66E1E6D7B74}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E23F1E64-37FC-4463-8158-E4D8BE9923D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E23F1E64-37FC-4463-8158-E4D8BE9923D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E23F1E64-37FC-4463-8158-E4D8BE9923D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E23F1E64-37FC-4463-8158-E4D8BE9923D0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {64CD5F3E-7CD9-4919-95E6-72CCA638B5D6}
+	EndGlobalSection
+EndGlobal
